@@ -1,0 +1,17 @@
+html {
+    background-color: chartreuse;
+}
+h1 {
+    text-align: center;
+    font-size: 100px; 
+}
+div {
+    display:flex;
+    justify-content:center;
+    width:100%;
+}
+button {
+    width: 100%;
+    height: 500px;
+    border-radius: 50%
+}
