@@ -3,7 +3,7 @@ html {
 }
 h1 {
     text-align: center;
-    font-size: 10000px; 
+    font-size: 1000px; 
 }
 div {
     display:flex;
@@ -11,12 +11,19 @@ div {
     width:100%;
 }
 button {
-    width: 525px;
-    height: 525px;
+    width: 5250px;
+    height: 5250px;
     border-radius: 50%;
-    background-color: rgb(39, 255, 1);
+    background-color: rgb(255, 1, 179);
 }
 img{
     width: 400px;
     height: 400px;
+}
+a{
+    font-size: 100px;
+    text-decoration: none;
+    color: pink;
+    position: absolute;
+    top: 0px;
 }
